@@ -1,0 +1,7 @@
+customer_id,name,email,city,signup_date
+1,Alice Jensen,alice@example.com,Copenhagen,2023-01-15
+2,Bob Nielsen,bob@example.com,Aarhus,2023-03-22
+3,Charlie Berg,,Odense,2023-06-10
+4,Diana Holm,diana@example.com,Copenhagen,2023-08-05
+5,Erik Dahl,erik@example.com,,2023-11-30
+6,Fiona Larsen,fiona@example.com,Aalborg,2024-02-14
