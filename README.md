@@ -9,7 +9,7 @@ A simple extract-transform-load pipeline that cleans raw sales data with pandas,
 - Loads data into a SQLite database
 - Runs aggregate queries and exports results
 → sales-etl-project
-``` Markdown
+Markdown
 → [sales-etl-project](./sales-etl-project)
 ### Customer Orders Analysis
 A pipeline that combines related customer and order datasets, cleans them with reusable functions, and generates revenue insights.
@@ -19,7 +19,7 @@ A pipeline that combines related customer and order datasets, cleans them with r
 - Joins tables and calculates revenue per customer
 - Identifies top customers and filters orders by city
 → customer-orders-project
-``` Markdown
+Markdown
 → [customer-orders-project](./customer-orders-project)
 ## Technologies
 - Python
