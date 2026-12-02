@@ -1,8 +1,0 @@
-order_id,customer_name,product,quantity,price,order_date
-1,Alice,Laptop,1,999.99,2024-01-15
-2,Bob,Mouse,2,25.50,2024-01-16
-3,Alice,Keyboard,1,,2024-01-17
-4,Charlie,Monitor,1,299.00,2024-01-18
-5,Bob,Laptop,1,1099.99,2024-01-19
-6,,Mouse,3,25.50,2024-01-20
-7,Diana,Headphones,2,79.99,2024-01-21
